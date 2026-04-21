@@ -1,0 +1,30 @@
+{
+  "name": "nt-image-comparison",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Brackstonian/nt-image-comparison.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Brackstonian/nt-image-comparison/issues"
+  },
+  "homepage": "https://github.com/Brackstonian/nt-image-comparison#readme",
+  "dependencies": {
+    "image-compare-viewer": "^1.6.2"
+  },
+  "devDependencies": {
+    "vite": "^8.0.9"
+  }
+}
